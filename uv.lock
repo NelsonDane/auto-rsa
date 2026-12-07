@@ -290,7 +290,7 @@ requires-dist = [
     { name = "fidelity-api", specifier = "==0.0.17" },
     { name = "firstrade", specifier = "==0.0.39" },
     { name = "nodriver", specifier = "==0.47.0" },
-    { name = "publicdotcom-py", specifier = "==0.1.27" },
+    { name = "publicdotcom-py", specifier = "==0.2.2" },
     { name = "pyotp", specifier = ">=2.10.0" },
     { name = "python-dotenv", specifier = ">=1.2.3" },
     { name = "requests", specifier = ">=2.34.2" },
@@ -1620,7 +1620,7 @@ wheels = [
 
 [[package]]
 name = "publicdotcom-py"
-version = "0.1.27"
+version = "0.2.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -1628,10 +1628,11 @@ dependencies = [
     { name = "python-dotenv" },
     { name = "requests" },
     { name = "typing-extensions" },
+    { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1e/62/255624ed4528736057346cfa924ee8bfb54261892fd9f624dc09996657cd/publicdotcom_py-0.1.27.tar.gz", hash = "sha256:ea687f399f4632cdabd925487cc2a608de2157139c82addbeed2b9dcb9a0961c", size = 253366, upload-time = "2026-10-20T17:52:49.554Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/93/77/8ae73de5c81014e545e175fe423cface0bdfb6c2e94f4596eaf9c14db8c9/publicdotcom_py-0.2.2.tar.gz", hash = "sha256:c504839a4bff940546a73865e8f6f2baa43c79f7974c77fb2f2387fb139a9ea1", size = 307240, upload-time = "2026-12-07T18:33:44.215Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e0/f0/f4d2c6fc4f484a8feadb64cbe1941615f0073ac001d9d531085e8ff97f8a/publicdotcom_py-0.1.27-py3-none-any.whl", hash = "sha256:446e7e54c2f04727417b015b0ea1703f581ae6108f8b5901bf4ac05d91d0808d", size = 143557, upload-time = "2026-10-20T17:52:47.93Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/5d/2a500df84b059187bc1fb5b12ea1bfbf3593cec1a701a4643fc2b942ddec/publicdotcom_py-0.2.2-py3-none-any.whl", hash = "sha256:71e1101c5934da0a1c3224f1ec2778148a08b8a4e6a385bfd340b7c23aaaedd5", size = 172950, upload-time = "2026-12-07T18:33:42.629Z" },
 ]
 
 [[package]]
